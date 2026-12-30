@@ -3,7 +3,7 @@ db.users.insertOne({
   age: 30,
   email: "alice@gmail.com",
   orders: [
-    { product: "Phone", price: 800 },
+    { product: "Phone new", price: 800 },
     { product: "Laptop", price: 1200 }
   ]
 });
